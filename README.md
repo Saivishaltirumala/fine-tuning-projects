@@ -18,6 +18,7 @@ A progressive, hands-on collection of LLM fine-tuning projects using the Hugging
 | # | Project | Concepts Covered | Location |
 |---|---------|-----------------|----------|
 | 01 | Safe Local Fine-Tuning | Transformers + PEFT + TRL stack, LoRA config (rank, alpha, dropout, target modules), SFTTrainer, CPU-safe, crash-proof | `project-01-safe-local-finetune/` |
+| 02 | QLoRA Basics | 4-bit quantization (NF4), double quantization, BitsAndBytesConfig, prepare_model_for_kbit_training, memory comparison, dual-mode (GPU real / CPU demo) | `project-02-qlora-basics/` |
 
 ## Setup
 
